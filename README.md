@@ -7,6 +7,8 @@
 ![EDA](https://img.shields.io/badge/PCB-JLC--EDA-blue)
 ![CAD](https://img.shields.io/badge/CAD-Fusion_360-yellow?logo=autodesk)
 
+嘉立创EDA为首发开源平台，具体工程请查看：https://oshwhub.com/eda_ctnavknz/project_cmmlrawr
+
 ## 我是谁，为什么做这个
 
 我是 RainCatStar，SSIR_GDSYZX 成员，致力于平面运动控制与粉体流控工程探索。本项目旨在从零搭建一台开源沙画机器人，验证 CoreXY 运动学、粉体流变学与闭环标定算法。
@@ -56,6 +58,8 @@
 ## 现状与约束
 
 - 此前未接触过嘉立创 EDA 和 RTOS，方案已降级：**嘉立创 EDA 双层板（自学中）** + **ESP32 Arduino 框架（millis() 多任务 + 状态机，不使用 RTOS）**
+- 目前正在绘制：步进电机控制回路(原理图)
+- 已完成绘制: ESP32-S3-Wroom-1连接 + 12V/5V/3V3降压回路(原理图)
 - 硬件电路板将在 80 天内从零开始自学嘉立创 EDA 完成双层板设计
 
 ## 仓库结构
